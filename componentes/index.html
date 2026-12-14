@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Componentes · Torra Miúda</title>
+  <link rel="icon" href="/grao.svg" />
+  <link rel="stylesheet" href="/src/refinado.css" />
+  <style>
+    .folha { padding: 64px 0 96px; display: grid; gap: 56px; }
+    .bloco { border-top: 1.5px solid var(--tinta); padding-top: 20px; display: grid; grid-template-columns: 220px 1fr; gap: 32px; }
+    .bloco h2 { font-size: 24px; }
+    .bloco h2 small { display: block; font: 11px var(--mono); color: var(--tinta-2); margin-top: 6px; }
+    .linha-demo { display: flex; flex-wrap: wrap; align-items: center; gap: 28px; }
+    .amostra { width: 120px; }
+    .amostra i { display: block; height: 72px; border: 1.5px solid var(--tinta); }
+    .amostra span { font: 11px var(--mono); display: block; margin-top: 6px; }
+    .estado { display: grid; gap: 8px; justify-items: start; font: 11px var(--mono); color: var(--tinta-2); }
+    .tipos p { margin-bottom: 10px; }
+    .fundo-escuro { background: var(--tinta); padding: 28px; }
+    .selo.solto { position: relative; inset: auto; transform: none; }
+    @media (max-width: 800px) { .bloco { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topo"><div class="moldura topo-dentro"><a href="/" class="marca"><svg viewBox="0 0 32 40" class="marca-grao" aria-hidden="true"><path d="M16 2C6 6 2 16 4 26s8 12 12 12 10-3 12-12S26 6 16 2Z" /><path d="M16 4c-4 8 4 14 0 22s2 10 0 12" class="risco" /></svg><span>Torra<br />Miúda</span></a><nav class="menu"><a href="/">Site</a><a href="/comparar/">Antes e depois</a><a href="/esboco/">Esboço da IA</a></nav></div></header>
+  <main class="moldura folha">
+    <div><p class="sobrelinha">Folha de componentes</p><h1>As peças do site, num lugar só.</h1></div>
+
+    <section class="bloco"><h2>Cores<small>vindas do cafezal</small></h2>
+      <div class="linha-demo">
+        <div class="amostra"><i style="background:var(--tinta)"></i><span>Tinta #1C1A17</span></div>
+        <div class="amostra"><i style="background:var(--papel)"></i><span>Papel #ECEEE9</span></div>
+        <div class="amostra"><i style="background:var(--musgo)"></i><span>Folha #23402F</span></div>
+        <div class="amostra"><i style="background:var(--cereja)"></i><span>Cereja #B4321F</span></div>
+        <div class="amostra"><i style="background:var(--cobre)"></i><span>Cobre #9A5A22</span></div>
+      </div>
+    </section>
+
+    <section class="bloco tipos"><h2>Tipografia<small>três vozes</small></h2>
+      <div><p style="font:40px var(--serifa)">Young Serif para títulos</p><p>Public Sans para o texto corrido, legível em qualquer tela.</p><p class="sobrelinha">Martian Mono para dados e etiquetas</p></div>
+    </section>
+
+    <section class="bloco"><h2>Botões<small>cada um com um papel</small></h2>
+      <div class="linha-demo">
+        <div class="estado"><a href="#" class="btn-carimbo">Carimbo</a>principal · afunda no clique</div>
+        <div class="estado"><button class="btn-carimbo" disabled>Indisponível</button>desativado</div>
+        <div class="estado"><a href="#" class="btn-seta">Link com seta <svg viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5" /></svg></a>secundário · a seta anda</div>
+        <div class="estado"><button class="btn-sacola">Pôr na sacola</button>ação no produto</div>
+        <div class="estado fundo-escuro"><button class="btn-carimbo claro">Sobre fundo escuro</button></div>
+      </div>
+    </section>
+
+    <section class="bloco"><h2>Banners<small>avisos e destaques</small></h2>
+      <div style="display:grid;gap:28px">
+        <div class="faixa"><div class="faixa-trilho"><span>Faixa rolante</span><span>Pausa ao passar o mouse</span><span>Respeita "reduzir movimento"</span><span>Faixa rolante</span><span>Pausa ao passar o mouse</span><span>Respeita "reduzir movimento"</span></div></div>
+        <div class="linha-demo"><div class="selo solto"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><path id="c2" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0" /></defs><text><textPath href="#c2">TORRA DA SEMANA · TORRA DA SEMANA · </textPath></text></svg><b>42</b></div><p style="max-width:40ch">Selo giratório com texto em círculo, usado para marcar o lote da semana sobre a etiqueta.</p></div>
+      </div>
+    </section>
+
+    <section class="bloco"><h2>Controles<small>escolhas sem formulário chato</small></h2>
+      <div class="linha-demo">
+        <div class="tamanho" style="margin:0;width:200px"><button aria-checked="true">250 g</button><button aria-checked="false">500 g</button></div>
+        <dl class="perfil" style="padding:0;width:220px"><div><dt>Doçura</dt><dd style="--n:4"></dd></div><div><dt>Acidez</dt><dd style="--n:2"></dd></div></dl>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

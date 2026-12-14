@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Antes e depois · Torra Miúda</title>
+  <link rel="icon" href="/grao.svg" />
+  <link rel="stylesheet" href="/src/refinado.css" />
+  <link rel="stylesheet" href="./comparar.css" />
+</head>
+<body class="comparar">
+  <header class="barra">
+    <div class="barra-titulo"><span class="marca-texto">Antes e depois</span><small>Mesmo conteúdo, mesma ordem de seções. Arraste a linha.</small></div>
+    <div class="segmentado escuro" role="group" aria-label="Visualização">
+      <button type="button" data-modo="deslizar" aria-pressed="true">Deslizar</button>
+      <button type="button" data-modo="antes" aria-pressed="false">Esboço da IA</button>
+      <button type="button" data-modo="depois" aria-pressed="false">Refinado</button>
+    </div>
+    <nav class="barra-links"><a href="/componentes/">Componentes</a><a href="#mudancas">O que mudou</a></nav>
+  </header>
+
+  <div class="palco" data-modo="deslizar" style="--corte: 50%">
+    <iframe class="quadro depois" src="/" title="Versão refinada"></iframe>
+    <iframe class="quadro antes" src="/esboco/" title="Esboço gerado por IA"></iframe>
+    <div class="regua" aria-hidden="true"><span class="tag-a">Esboço da IA</span><span class="alca"><svg viewBox="0 0 24 24"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6" /></svg></span><span class="tag-d">Refinado</span></div>
+    <input class="controle" type="range" min="0" max="100" value="50" aria-label="Posição da comparação" />
+  </div>
+
+  <section id="mudancas" class="mudancas moldura">
+    <p class="sobrelinha">O que mudou</p>
+    <h2>Oito decisões que tiram a cara de gerado.</h2>
+    <ol>
+      <li><b>Texto que diz alguma coisa.</b> "Desperte seu potencial com o café perfeito" virou "Café torrado em lotes de 6 kg, uma vez por semana". Um fato concreto convence mais que um adjetivo.</li>
+      <li><b>Números que dá pra conferir.</b> "10k+ clientes felizes" e "24/7" saíram. Entraram 6 kg por fornada, 4 sítios e 3 dias até a entrega.</li>
+      <li><b>Cor com motivo.</b> O gradiente roxo e azul não tem relação com café. A paleta nova vem do cafezal: verde da folha, vermelho da cereja madura, cobre da torra.</li>
+      <li><b>Botões com personalidade.</b> O botão principal virou um carimbo que afunda quando é clicado. O secundário é um link com seta que anda. Cada um tem um papel.</li>
+      <li><b>Banner em vez de emoji gigante.</b> O quadrado com ☕ virou a etiqueta do lote, com ilustração própria, dados do sítio e a data escrita à mão.</li>
+      <li><b>Cards diferentes para conteúdos diferentes.</b> Os três cards iguais viraram uma curva de torra interativa (processo) e rótulos com perfil de sabor e seletor de tamanho (produtos).</li>
+      <li><b>Depoimento de gente, não de estrela.</b> Cinco estrelas repetidas não dizem nada. Agora são pessoas com cidade e o que elas compram, uma em destaque.</li>
+      <li><b>Chamada que resolve.</b> "Pronto para transformar sua rotina?" virou um ticket de assinatura que já calcula o valor por mês conforme o ritmo e a quantidade.</li>
+    </ol>
+  </section>
+  <script type="module" src="./comparar.js"></script>
+</body>
+</html>
