@@ -92,7 +92,7 @@ h1 em { font-style: normal; color: var(--cereja); white-space: nowrap; }
 .etiqueta figcaption { margin-top: 14px; font-family: var(--serifa); font-size: 18px; text-align: center; }
 .selo { position: absolute; top: -48px; right: -40px; width: 116px; height: 116px; display: grid; place-items: center; background: var(--tinta); color: var(--papel); border-radius: 50%; transform: rotate(-1.6deg); }
 .selo svg { position: absolute; inset: 0; animation: girar 22s linear infinite; }
-.selo text { font: 10.5px var(--mono); fill: var(--papel); letter-spacing: .16em; }
+.selo text { font: 9.5px var(--mono); fill: var(--papel); letter-spacing: .1em; }
 .selo b { font: 34px var(--serifa); color: var(--cereja); }
 @keyframes girar { to { transform: rotate(360deg); } }
 

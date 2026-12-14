@@ -7,6 +7,8 @@ Demonstração de portfólio: o mesmo site em duas versões.
 - `/comparar/` — antes e depois com controle deslizante e a lista do que mudou.
 - `/componentes/` — folha de componentes (cores, tipos, botões, banners, controles).
 
+![Antes e depois](docs/prints/comparar.png)
+
 A Torra Miúda é uma empresa fictícia. Planejamento e decisões em [docs/planejamento.md](docs/planejamento.md).
 
 ## Rodar
