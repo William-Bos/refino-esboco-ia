@@ -1,20 +1,23 @@
-# Refino de esboço feito por IA · Torra Miúda
+# Refino de site feito por IA · Torra Miúda
 
-Demonstração de portfólio: o mesmo site em duas versões.
+O mesmo site em duas versões: o esboço do jeito que a IA costuma entregar e a versão refinada, com identidade própria. Mostra o que muda quando um site sai do "genérico" para algo que parece da marca.
 
-- `/esboco/` — o esboço do jeito que a IA costuma entregar (gradiente roxo, cards iguais, emojis, textos vagos).
-- `/` — a versão refinada, com a mesma estrutura e componentes próprios (botão carimbo, etiqueta do lote, curva de torra interativa, rótulos de produto, ticket de assinatura).
-- `/comparar/` — antes e depois com controle deslizante e a lista do que mudou.
-- `/componentes/` — folha de componentes (cores, tipos, botões, banners, controles).
+**[Ver o antes e depois](https://refino-esboco-ia.vercel.app/comparar/)**
 
 ![Antes e depois](docs/prints/comparar.png)
 
-A Torra Miúda é uma empresa fictícia. Planejamento e decisões em [docs/planejamento.md](docs/planejamento.md).
+## O que dá para ver
+- **Esboço**: gradiente roxo, cards iguais, emojis e textos vagos, como sai da IA.
+- **Versão refinada**: mesma estrutura, com componentes próprios (botão carimbo, etiqueta do lote, curva de torra interativa, rótulos de produto, ticket de assinatura).
+- **Comparação** com controle deslizante e a lista do que mudou.
+- **Folha de componentes**: cores, fontes, botões, banners e controles, pronta para quem continuar o site.
 
-## Rodar
+| Esboço | Refinado |
+|---|---|
+| ![Esboço](docs/prints/esboco.png) | ![Refinado](docs/prints/refinado.png) |
 
-```bash
-npm install
-npm run dev      # http://localhost:5173
-npm run build    # gera dist/ (a Vercel detecta Vite sozinha)
-```
+**Tecnologias:** HTML, CSS e JavaScript.
+
+> Demonstração: a Torra Miúda é uma empresa fictícia.
+
+<sub>Documentação técnica: [docs/TECNICO.md](docs/TECNICO.md) · planejamento: [docs/planejamento.md](docs/planejamento.md)</sub>

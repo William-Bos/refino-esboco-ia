@@ -14,3 +14,5 @@ Mostrar o processo, não só o resultado: um esboço "com cara de IA" e a versã
 
 ## Histórico
 - 14/12: primeira versão das quatro páginas.
+
+- 15/12/2026: README virou vitrine para clientes; a parte técnica (comandos, variáveis, estrutura, deploy) foi para `docs/TECNICO.md`.
